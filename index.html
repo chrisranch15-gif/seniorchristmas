@@ -381,7 +381,7 @@ footer a{color:#E9D9BF;text-decoration:none}
 <canvas id="fx" aria-hidden="true"></canvas>
 
 <script>
-const DEADLINE = "Monday, December 15";
+const DEADLINE = "Tuesday, December 15";
 const DROPOFF = "Keller Williams Federal Way · 33434 8th Ave S, Suite 103, Federal Way, WA 98003";
 const DEADLINE_DATE = "2026-12-15";   // "YYYY-MM-DD" or ""
 const VENMO = "jessica-montesi";
@@ -651,7 +651,7 @@ async function claim(name, phone, email, role, optin){
       <h3 id="mTitle">${one ? `You're ${esc(list[0].name)}'s ${title}!` : `You're ${title} for ${list.length} seniors!`}</h3>
       ${one ? `<p class="sub">Shop for: ${list[0].wish.map(esc).join(" · ")}</p>`
             : `<ul class="donelist">${list.map(s => `<li><b>${esc(lbl(s))}</b> — ${s.wish.map(esc).join(", ")}</li>`).join("")}</ul>`}
-      <p style="font-size:14px;line-height:1.5">Please get gifts to us${DEADLINE?` by <b>${esc(DEADLINE)}</b>`:""}. Drop off at <b>Keller Williams Federal Way</b> (weekdays, 9 AM to 5 PM). <b>Your confirmation email has the address and details.</b></p>
+      <p style="font-size:14px;line-height:1.5">Please get gifts to us${DEADLINE?` by <b>${esc(DEADLINE)}</b>`:""}. Drop off at <b>Keller Williams Federal Way</b> or <b>Keller Williams Gig Harbor</b> (weekdays, 9 AM to 5 PM), or we can pick them up. <b>Your confirmation email has the addresses and details.</b></p>
       <div class="labelnote" style="text-align:left">🎁 <b>No need to wrap.</b> A Christmas bag is perfect.<br>🏷️ ${one ? `Please label it <b>"${esc(lbl(list[0]))}"</b>.` : `Use <b>one bag per senior</b>, each labeled with their number and name.`} It's how we track hundreds of gifts and make sure no one is missed.</div>
       <p style="font-size:13px;color:var(--muted)">We've emailed you these details too.</p>
       <div class="actions">
