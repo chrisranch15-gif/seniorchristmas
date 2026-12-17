@@ -316,7 +316,7 @@ body.closed .closed-note{display:block;position:relative;overflow:hidden;text-al
     <p class="big">Because of you, <b id="cnCount">so many</b> seniors at Hallmark Manor will have a gift to open this Christmas.</p>
     <p>We truly appreciate every one of you. You shopped their wish lists, bagged and labeled every gift, and made time for it in the busiest month of the year. Some of you adopted one senior and some of you adopted a dozen. Every single bag matters to someone who might not have opened anything otherwise.</p>
     <p>This drive has been the best part of our Christmas for 12 years, and you made this one special. We can't wait to do it again with you next year.</p>
-    <p class="last" id="cnLast">Already adopted? Gifts on the way are still welcome. If you're dropping off, both offices are open until 5 PM today.</p>
+    <p class="last" id="cnLast">Already adopted and your gifts are still on the way? No problem at all, we're watching for them and every one will get to Hallmark Manor. Drop-offs are welcome at either office weekdays until 5 PM, and shipped gifts are welcome too.</p>
     <div class="cd" aria-live="polite"><div class="cd-num" id="cdDays">333</div><div class="cd-lbl">days until next year's<br><b>wish list goes live</b></div></div>
     <div class="sig">With gratitude,<br>The Ranch Real Estate Group</div>
   </section>
@@ -419,7 +419,7 @@ body.closed .closed-note{display:block;position:relative;overflow:hidden;text-al
 
 <script>
 const CLOSED = true;                 // adoptions closed for the season
-const LAST_DAY = "2026-12-17";       // last drop-off day (local)
+const LAST_DAY = "2026-12-22";       // keep the "gifts still welcome" line and drop-off box through this day
 const NEXT_LIST = "2027-11-15";      // countdown target for next year's list
 const DEADLINE = "Tuesday, December 15";
 const DROPOFF = "Federal Way · 33434 8th Ave S, Suite 103, Federal Way, WA 98003 or Gig Harbor · 3212 50th St Ct NW, Suite 200, Gig Harbor, WA 98335";
@@ -811,7 +811,6 @@ if(CLOSED){
   const ymd = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
   const tk = ymd(today);
   if(tk > LAST_DAY){ const l = $("#cnLast"); if(l) l.style.display = "none"; const dp = document.querySelector(".info .panel"); if(dp) dp.style.display = "none"; }
-  else if(tk < LAST_DAY){ const l = $("#cnLast"); if(l) l.textContent = "Already adopted? Gifts on the way are still welcome. Both offices are open weekdays until 5 PM."; }
   const [y,m,d] = NEXT_LIST.split("-").map(Number);
   const days = Math.max(0, Math.round((new Date(y,m-1,d) - today) / 864e5));
   $("#cdDays").textContent = days.toLocaleString();
